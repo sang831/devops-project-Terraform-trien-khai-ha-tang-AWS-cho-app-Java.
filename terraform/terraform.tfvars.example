@@ -1,0 +1,18 @@
+# Copy to terraform.tfvars and fill in real values (terraform.tfvars is gitignored)
+environment          = "dev"
+aws_region           = "us-east-1"
+vpc_cidr             = "10.0.0.0/16"
+public_subnets       = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnets      = ["10.0.11.0/24", "10.0.12.0/24"]
+availability_zones   = ["us-east-1a", "us-east-1b"]
+app_port             = 4040
+ecr_repository_name  = "java-login-app"
+image_tag            = "v1"
+db_name              = "UserDB"
+db_username          = "admin"
+db_password          = "REPLACE_WITH_STRONG_PASSWORD"
+db_multi_az          = false
+instance_type        = "t3.micro"
+asg_min_size         = 1
+asg_max_size         = 2
+asg_desired_capacity = 1

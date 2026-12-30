@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Java Login App</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <main class="card">
+        <h1>Welcome</h1>
+        <p class="subtitle">Spring Boot 3-tier demo application.</p>
+        <a class="btn" th:href="@{/login}">Sign In</a>
+        <a class="btn btn-secondary" th:href="@{/register}">Create Account</a>
+    </main>
+</body>
+</html>

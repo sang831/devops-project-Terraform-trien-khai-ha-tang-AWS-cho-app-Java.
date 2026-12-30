@@ -1,0 +1,24 @@
+# Build output
+target/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Git & IDE
+.git/
+.gitignore
+.idea/
+.vscode/
+*.iml
+.settings/
+.classpath
+.project
+
+# Logs & misc
+*.log
+*.md
+docker-compose.yml
+Dockerfile
+.dockerignore
